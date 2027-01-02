@@ -21,9 +21,9 @@ jobs:
       - uses: pnpm/action-setup@v6
 
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
-          node-version: '24' # renovate: datasource=node-version depName=node versioning=node
+          node-version: '26' # renovate: datasource=node-version depName=node versioning=node
           cache: 'pnpm'
 
       - name: Install dependencies and build

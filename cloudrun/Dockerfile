@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=node versioning=node
-FROM node:24-slim
+FROM node:26-slim
 
 LABEL maintainer="shion1305"
 LABEL org.opencontainers.image.source="https://github.com/Shion1305/shion-project-business-card-frontend"
